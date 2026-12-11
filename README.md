@@ -1,5 +1,5 @@
 # TP Final – Sistema de gestión de personal y armamento policial
-Curso de Java Inicial · Tecno3F · Municipalidad de Tres de Febrero
+Curso de Java Inicial Tecno3F Municipalidad de Tres de Febrero
 
 ## Estructura
 - `src/EstadoArma.java` – enum (NUEVA, EN_MANTENIMIENTO, EN_USO)
